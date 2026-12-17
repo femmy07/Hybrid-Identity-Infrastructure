@@ -1,0 +1,12 @@
+reports/
+private/
+*.json
+!sample/lab.json
+*.csv
+*.html
+*.log
+.env
+
+!sample/remediated.json
+!docs/before.html
+!docs/after.html
