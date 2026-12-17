@@ -1,0 +1,49 @@
+{
+  "verifiedDomains": [
+    "woodland.example"
+  ],
+  "users": [
+    {
+      "id": "A01",
+      "upn": "alex@woodland.example",
+      "smtp": [
+        "alex@woodland.example"
+      ]
+    },
+    {
+      "id": "A02",
+      "upn": "kim@woodland.example",
+      "smtp": [
+        "kim@woodland.example"
+      ]
+    },
+    {
+      "id": "A03",
+      "upn": "lee@woodland.example",
+      "smtp": []
+    }
+  ],
+  "servers": [
+    {
+      "name": "SYNC01",
+      "staging": false,
+      "scheduler": true,
+      "phsConfigured": true,
+      "exportHealthy": true
+    },
+    {
+      "name": "SYNC02",
+      "staging": true,
+      "scheduler": true,
+      "phsConfigured": true,
+      "exportHealthy": true
+    }
+  ],
+  "evidence": {
+    "dnsResolution": true,
+    "gpoReview": true,
+    "phsPilot": true,
+    "scopeApproved": true,
+    "stagingParity": true
+  }
+}
